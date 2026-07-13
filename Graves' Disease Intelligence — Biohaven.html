@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<!-- saved from url=(0069)file:///Users/ryan/Downloads/graves-disease-intelligence_4.html#brief -->
+<html lang="en" data-theme="light"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graves' Disease Intelligence — Biohaven</title>
+<meta name="description" content="Graves&#39; Disease Regulatory &amp; Competitive Intelligence. A Biohaven intelligence platform.">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Graves&#39; Disease Intelligence — Biohaven_files/css2" rel="stylesheet">
+<style>
+:root{
+    --navy:#002A61;
+    --navy-deep:#001333;
+    --navy-mid:#023172;
+    --green:#58BD2B;
+    --green-deep:#2C7A16;
+    --cyan:#00A3DA;
+    --blue:#0047BB;
+    --purple:#6D2077;
+    --coral:#E5573B;
+    --bg:#EEF3EF;
+    --band:#E4ECE6;
+    --card:#FFFFFF;
+    --line:#DCE5DF;
+    --text:#0E1B2E;
+    --muted:#66707F;
+    --display: 'Space Grotesk', Arial, sans-serif;
+    --mono: 'IBM Plex Mono', 'Courier New', monospace;
+    --tint-green:#E7F6E4; --tint-green-text:#2C7A16;
+    --tint-blue:#E4F0FB; --tint-blue-text:#0047BB;
+    --tint-gray:#EDEDEF; --tint-gray-text:#4D4D4F;
+    --tint-red:#FBE7E7; --tint-red-text:#B23A3A;
+    --tint-amber:#FFF3DE; --tint-amber-text:#9A6300;
+    --tint-coral:#FBEAE6; --tint-coral-text:#E5573B;
+    --tint-purple:#F0E7F2; --tint-purple-text:#6D2077;
+    --tint-teal:#E1F3F6; --tint-teal-text:#00838F;
+    --row-hover:#F6FAF7;
+    --thead-bg:#EBF1EC;
+    --line-strong:#C7D6CC;
+    --note-bg:#F0F6F1;
+    --icon-color:#002A61;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--blue); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 24px;}
+  ::selection{background:var(--green); color:var(--navy-deep);}
+
+  .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  /* ===== HEADER / HERO ===== */
+  header.site{
+    position:relative;
+    background:
+      radial-gradient(circle at 85% -10%, rgba(88,189,43,0.16), transparent 45%),
+      linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 55%, var(--navy-mid) 100%);
+    color:#fff;
+    padding:38px 0 0;
+    overflow:hidden;
+  }
+  header.site::before{
+    content:"";
+    position:absolute; inset:0;
+    background-image: radial-gradient(rgba(255,255,255,0.07) 1px, transparent 1.4px);
+    background-size:22px 22px;
+    opacity:0.5;
+    pointer-events:none;
+  }
+  .brand-row{position:relative; z-index:2; display:flex; align-items:center; justify-content:space-between; margin-bottom:30px; flex-wrap:wrap; gap:16px;}
+  .logo-mark{display:flex; align-items:center; gap:10px; font-family:var(--display); font-weight:700; font-size:21px;}
+  nav.top{display:flex; gap:24px; font-size:13.5px;}
+  nav.top a{color:#B9C9E6; font-weight:600; letter-spacing:.01em; position:relative; padding-bottom:4px;}
+  nav.top a.active{color:#fff;}
+  nav.top a.active::after{content:""; position:absolute; left:0; right:0; bottom:0; height:2px; background:var(--green); border-radius:2px;}
+
+  .hero-grid{position:relative; z-index:2; display:grid; grid-template-columns:1.15fr 0.85fr; gap:20px; align-items:center; padding-bottom:30px;}
+  .eyebrow{color:var(--green); font-family:var(--mono); font-weight:600; font-size:12px; letter-spacing:.14em; text-transform:uppercase; margin-bottom:14px; display:flex; align-items:center; gap:8px;}
+  .eyebrow .rule{width:22px; height:1px; background:var(--green); display:inline-block;}
+  h1.hero{font-family:var(--display); font-size:clamp(30px,4.4vw,46px); margin:0 0 16px; font-weight:700; letter-spacing:-0.01em; max-width:620px;}
+  p.hero-sub{max-width:520px; color:#C6D5EE; font-size:15px; margin:0 0 20px;}
+  .refresh-line{display:flex; align-items:center; gap:10px; font-size:12.5px; color:#93A9CE; font-family:var(--mono);}
+  .dot{width:7px; height:7px; border-radius:50%; background:var(--green); display:inline-block; box-shadow:0 0 0 0 rgba(88,189,43,0.6); animation:pulseDot 2s infinite;}
+  @keyframes pulseDot{0%{box-shadow:0 0 0 0 rgba(88,189,43,0.55);}70%{box-shadow:0 0 0 6px rgba(88,189,43,0);}100%{box-shadow:0 0 0 0 rgba(88,189,43,0);}}
+  #refreshBtn{
+    font-family:var(--mono); font-size:11.5px; color:var(--green); background:rgba(88,189,43,0.1);
+    border:1px solid rgba(88,189,43,0.35); border-radius:20px; padding:3px 11px; cursor:pointer; transition:background .15s;
+  }
+  #refreshBtn:hover{background:rgba(88,189,43,0.22);}
+  #refreshBtn:disabled{opacity:.5; cursor:default;}
+  .live-badge{display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:.05em; color:var(--tint-green-text); background:var(--tint-green); border-radius:20px; padding:2px 8px; margin-left:8px; vertical-align:middle;}
+  .live-badge .dot2{width:5px; height:5px; border-radius:50%; background:var(--green-deep); animation:pulseDot 2s infinite;}
+  .stale-badge{display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:.05em; color:var(--tint-amber-text); background:var(--tint-amber); border-radius:20px; padding:2px 8px; margin-left:8px; vertical-align:middle;}
+
+  .hero-art{position:relative; display:flex; align-items:center; justify-content:center; min-height:260px;}
+  .burst-ring{position:absolute; border:1px solid rgba(88,189,43,0.18); border-radius:50%;}
+  .stats{position:relative; z-index:2; display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:rgba(255,255,255,0.12); border-top:1px solid rgba(255,255,255,0.14);}
+  .stat{background:rgba(255,255,255,0.03); padding:20px 22px 18px; transition:background .2s;}
+  .stat:hover{background:rgba(255,255,255,0.07);}
+  .stat .label{font-family:var(--mono); font-size:10.5px; color:#8FA6CC; text-transform:uppercase; letter-spacing:.09em; font-weight:600;}
+  .stat .value{font-family:var(--display); font-size:32px; font-weight:700; margin:8px 0 4px; color:#fff;}
+  .stat .sub{font-size:11.5px; color:#7C93BD;}
+
+  .disclaimer-bar{background:var(--band); border-bottom:1px solid var(--line); font-size:12.5px; color:var(--muted); padding:11px 0;}
+
+  /* ===== SECTIONS ===== */
+  main section{padding:52px 0 8px;}
+  main section.band{background:var(--band); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  main section.band .wrap{padding-top:6px;}
+  .section-head{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:6px;}
+  .section-head-left{display:flex; align-items:center; gap:14px;}
+  .section-icon{width:38px; height:38px; border-radius:11px; background:var(--card); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; flex-shrink:0; box-shadow:0 1px 2px rgba(14,27,46,0.04);}
+  .section-icon svg{width:20px; height:20px;}
+  .section-tag{color:var(--blue); font-family:var(--mono); font-weight:600; font-size:11.5px; text-transform:uppercase; letter-spacing:.1em;}
+  h2.section-title{font-family:var(--display); font-size:26px; margin:4px 0 4px; color:var(--navy); font-weight:700; letter-spacing:-0.01em;}
+  .source-line{font-size:12.5px; color:var(--muted); margin-bottom:20px;}
+  .source-line a{color:var(--muted); text-decoration:underline;}
+
+  .filters{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px;}
+  select.filter{
+    font-family:inherit; font-size:13px; padding:8px 12px; border-radius:20px; border:1px solid var(--line); background:var(--card); color:var(--text); cursor:pointer;
+  }
+  select.filter:hover{border-color:var(--blue);}
+  .count-pill{font-size:12.5px; color:var(--muted); align-self:center; margin-left:auto; font-family:var(--mono);}
+
+  .table-card{background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-bottom:10px; box-shadow:0 1px 2px rgba(14,27,46,0.03);}
+  table{width:100%; border-collapse:collapse; font-size:13.5px;}
+  thead th{
+    text-align:left; background:var(--thead-bg); color:var(--navy); font-family:var(--mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.06em;
+    padding:11px 14px; border-bottom:1px solid var(--line); white-space:nowrap;
+  }
+  tbody td{padding:11px 14px; border-bottom:1px solid var(--line); vertical-align:top;}
+  tbody tr:last-child td{border-bottom:none;}
+  tbody tr{position:relative; transition:background .15s;}
+  tbody tr:hover{background:var(--row-hover);}
+  tbody tr:hover td:first-child{box-shadow:inset 3px 0 0 var(--green);}
+  .nct{color:var(--muted); font-size:11px; font-family:var(--mono); display:block; margin-top:2px;}
+  .badge{display:inline-block; font-size:10.5px; font-weight:700; padding:3px 9px; border-radius:20px; font-family:var(--mono); letter-spacing:.01em;}
+  .badge.recruiting{background:var(--tint-green); color:var(--tint-green-text);}
+  .badge.active{background:var(--tint-blue); color:var(--tint-blue-text);}
+  .badge.completed{background:var(--tint-gray); color:var(--tint-gray-text);}
+  .badge.terminated{background:var(--tint-red); color:var(--tint-red-text);}
+  .badge.notyet{background:var(--tint-amber); color:var(--tint-amber-text);}
+  .badge.other{background:var(--tint-gray); color:var(--tint-gray-text);}
+  .loading-row td{text-align:center; color:var(--muted); padding:28px; font-size:13px;}
+
+  .card-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px;}
+  .doc-card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:17px 19px; transition:transform .15s, box-shadow .15s;}
+  .doc-card:hover{transform:translateY(-2px); box-shadow:0 8px 18px rgba(14,27,46,0.07); border-color:var(--line-strong);}
+  .doc-card .title{font-size:14px; font-weight:700; margin:0 0 6px; color:var(--navy); line-height:1.35;}
+  .doc-card .meta{font-size:12px; color:var(--muted);}
+  .doc-card .date{font-size:11px; color:var(--muted); float:right; font-family:var(--mono);}
+
+  /* ===== COMPANY STAGE TRACKER ===== */
+  .tracker{display:flex; flex-direction:column; gap:10px;}
+  .track-row{
+    background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 24px;
+    display:grid; grid-template-columns:220px 1fr; gap:24px; align-items:center;
+    transition:box-shadow .2s, border-color .2s;
+  }
+  .track-row:hover{box-shadow:0 10px 24px rgba(14,27,46,0.08); border-color:var(--line-strong);}
+  .track-row.lead{border-left:4px solid var(--green);}
+  .track-id .company{font-family:var(--display); font-weight:700; font-size:16px; color:var(--navy); margin:0;}
+  .track-id .drug{font-family:var(--mono); font-size:12px; color:var(--blue); font-weight:600; margin:2px 0 6px;}
+  .track-id .mech{font-size:11.5px; color:var(--muted); line-height:1.4;}
+
+  .stage-track{position:relative;}
+  .stage-bar{position:relative; height:6px; background:var(--band); border-radius:4px; overflow:hidden;}
+  .stage-fill{position:absolute; left:0; top:0; height:100%; border-radius:4px; transition:width 1s ease;}
+  .stage-labels{display:flex; justify-content:space-between; margin-top:8px;}
+  .stage-labels span{font-family:var(--mono); font-size:9.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.03em; flex:1; text-align:center;}
+  .stage-labels span:first-child{text-align:left;}
+  .stage-labels span:last-child{text-align:right;}
+  .stage-labels span.reached{color:var(--navy); font-weight:700;}
+  .stage-marker{
+    position:absolute; top:50%; width:14px; height:14px; border-radius:50%; border:2.5px solid var(--card);
+    transform:translate(-50%,-50%); box-shadow:0 0 0 2px currentColor;
+  }
+  .catalyst-note{margin-top:12px; font-size:12.5px; color:var(--text); background:var(--note-bg); border-radius:8px; padding:10px 12px;}
+  .catalyst-note b{color:var(--navy); font-family:var(--mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; display:block; margin-bottom:3px;}
+  .track-src{margin-top:8px; font-size:11px;}
+  .moa-pill{display:inline-block; font-family:var(--mono); font-size:10px; font-weight:700; letter-spacing:.03em; padding:2px 8px; border-radius:20px; margin-bottom:8px;}
+
+  .mech-map{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 24px 18px; margin-bottom:22px;}
+  .mech-map-title{font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin-bottom:16px;}
+  .mech-flow{display:flex; align-items:flex-start; gap:6px; flex-wrap:wrap;}
+  .mech-step{width:120px; text-align:center; flex-shrink:0;}
+  .mech-icon{width:46px; height:46px; border-radius:12px; display:flex; align-items:center; justify-content:center; margin:0 auto 8px;}
+  .mech-icon svg{width:24px; height:24px;}
+  .mech-label{font-size:12.5px; font-weight:700; color:var(--navy); line-height:1.3;}
+  .mech-sub{font-size:11px; color:var(--muted); margin-top:2px;}
+  .mech-arrow{flex:1; min-width:64px; text-align:center; color:#B7C2BC; font-size:18px; padding-top:14px; display:flex; flex-direction:column; align-items:center; gap:8px;}
+  .mech-pill{font-family:var(--mono); font-size:9.5px; font-weight:700; padding:3px 8px; border-radius:20px; white-space:nowrap;}
+  .mech-map-foot{font-size:12px; color:var(--muted); margin-top:16px; padding-top:14px; border-top:1px solid var(--line);}
+
+  .legend{display:flex; flex-wrap:wrap; gap:18px; align-items:center; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 18px; margin-top:14px;}
+  .legend-title{font-family:var(--mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); font-weight:700;}
+  .legend-item{display:flex; align-items:center; gap:7px; font-size:12px; color:var(--text);}
+  .legend-item i{width:9px; height:9px; border-radius:50%; display:inline-block;}
+
+  /* ===== NEWS TIMELINE ===== */
+  .timeline{position:relative; padding-left:26px;}
+  .timeline::before{content:""; position:absolute; left:5px; top:6px; bottom:6px; width:2px; background:linear-gradient(to bottom, var(--green), var(--line));}
+  .t-item{position:relative; padding-bottom:26px;}
+  .t-item:last-child{padding-bottom:0;}
+  .t-dot{position:absolute; left:-26px; top:3px; width:12px; height:12px; border-radius:50%; background:var(--bg); border:2.5px solid var(--green);}
+  .t-item.trial .t-dot{border-color:var(--blue);}
+  .t-item.data .t-dot{border-color:var(--cyan);}
+  .t-item.approval .t-dot{border-color:var(--green);}
+  .t-date{font-family:var(--mono); font-size:11px; color:var(--muted); font-weight:600; letter-spacing:.02em;}
+  .t-body{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin-top:6px; transition:box-shadow .15s;}
+  .t-body:hover{box-shadow:0 8px 18px rgba(14,27,46,0.06);}
+  .tag{display:inline-block; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; padding:2px 8px; border-radius:4px; margin-bottom:6px; font-family:var(--mono);}
+  .tag.approval{background:var(--tint-green); color:var(--tint-green-text);}
+  .tag.trial{background:var(--tint-amber); color:var(--tint-amber-text);}
+  .tag.data{background:var(--tint-blue); color:var(--tint-blue-text);}
+  .t-headline{font-size:14.5px; font-weight:700; margin:0 0 4px; color:var(--navy);}
+  .t-desc{font-size:13px; color:#3A4658; margin:0 0 5px;}
+  .t-src{font-size:11px; color:var(--muted);}
+
+  footer{background:var(--navy-deep); color:#8FA6CC; margin-top:56px; padding:44px 0 26px; font-size:13px;}
+  .footer-grid{display:grid; grid-template-columns:2fr 1fr 1fr; gap:30px; margin-bottom:26px;}
+  footer h4{color:#fff; font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.07em; margin:0 0 12px;}
+  footer a{color:#8FA6CC;}
+  footer ul{list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px;}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,0.12); padding-top:16px; font-size:11px; color:#6C84AC; font-family:var(--mono);}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-art{min-height:190px;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .card-grid{grid-template-columns:1fr;}
+    .track-row{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    nav.top{display:none;}
+    .mech-flow{flex-direction:column; align-items:center;}
+    .mech-arrow{flex-direction:row; padding-top:0; transform:rotate(90deg); margin:2px 0;}
+    .mech-arrow .mech-pill{transform:rotate(-90deg);}
+  }
+
+
+/* ===== THEME TOGGLE + DARK MODE ===== */
+.theme-toggle{
+  font-family:var(--mono); font-size:11.5px; color:#CFE0FF; background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.25); border-radius:20px; padding:5px 13px; cursor:pointer; transition:background .15s;
+}
+.theme-toggle:hover{background:rgba(255,255,255,0.18);}
+
+[data-theme="dark"]{
+  --bg:#0B1220;
+  --band:#0F1A2C;
+  --card:#111C30;
+  --line:#25324A;
+  --text:#E7ECF5;
+  --muted:#8FA0BE;
+  --row-hover:#16223A;
+  --thead-bg:#16223A;
+  --line-strong:#33456A;
+  --note-bg:#102A2A;
+  --icon-color:#BFD3F5;
+
+  --tint-green:rgba(88,189,43,0.16); --tint-green-text:#8FE070;
+  --tint-blue:rgba(0,71,187,0.30); --tint-blue-text:#8FB6FF;
+  --tint-gray:rgba(255,255,255,0.09); --tint-gray-text:#C3CBD8;
+  --tint-red:rgba(229,87,59,0.22); --tint-red-text:#FF9C86;
+  --tint-amber:rgba(198,138,0,0.24); --tint-amber-text:#F2C14E;
+  --tint-coral:rgba(229,87,59,0.22); --tint-coral-text:#FF9C86;
+  --tint-purple:rgba(109,32,119,0.30); --tint-purple-text:#E3A4EC;
+  --tint-teal:rgba(0,131,143,0.26); --tint-teal-text:#6FE0EE;
+}
+[data-theme="dark"] .doc-card:hover,
+[data-theme="dark"] .track-row:hover,
+[data-theme="dark"] .t-body:hover{ box-shadow:0 10px 26px rgba(0,0,0,0.5); }
+[data-theme="dark"] .table-card,
+[data-theme="dark"] .doc-card,
+[data-theme="dark"] .track-row,
+[data-theme="dark"] .t-body,
+[data-theme="dark"] .mech-map,
+[data-theme="dark"] .legend,
+[data-theme="dark"] .stat:hover{ box-shadow:0 1px 2px rgba(0,0,0,0.3); }
+[data-theme="dark"] .burst-ring{ border-color:rgba(88,189,43,0.28); }
+
+/* ===== COMPACT PAGE HEADER (subpages) ===== */
+.page-head{ position:relative; z-index:2; padding:34px 0 32px; }
+h1.page-title{ font-family:var(--display); font-size:clamp(26px,3.6vw,36px); margin:0 0 10px; font-weight:700; letter-spacing:-0.01em; max-width:660px; color:#fff; }
+p.page-sub{ max-width:600px; color:#C6D5EE; font-size:14.5px; margin:0 0 14px; }
+
+
+/* icon color inheritance so icons adapt to theme */
+.section-icon{ color:var(--icon-color); }
+.section-icon svg{ stroke:currentColor; fill:none; }
+.mech-icon svg{ stroke:currentColor; fill:none; }
+.mech-icon.tint-purple{ background:var(--tint-purple); color:var(--tint-purple-text); }
+.mech-icon.tint-blue{ background:var(--tint-blue); color:var(--tint-blue-text); }
+.mech-icon.tint-teal{ background:var(--tint-teal); color:var(--tint-teal-text); }
+.mech-icon.tint-coral{ background:var(--tint-coral); color:var(--tint-coral-text); }
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand-row">
+      <div class="logo-mark">
+        <svg viewBox="0 0 432 126" xmlns="http://www.w3.org/2000/svg" style="height:23px;width:auto;">
+          <text x="0" y="90" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="90">
+            <tspan fill="#58BD2B">bio</tspan><tspan fill="#FFFFFF">haven</tspan>
+          </text>
+        </svg>
+      </div>
+      <nav class="top">
+        <a href="file:///Users/ryan/Downloads/graves-disease-intelligence_4.html#dashboard" class="nav-link active">Dashboard</a>
+        <a href="file:///Users/ryan/Downloads/graves-disease-intelligence_4.html#brief" class="nav-link">Weekly Brief</a>
+        <a href="file:///Users/ryan/Downloads/graves-disease-intelligence_4.html#companies" class="nav-link">Company Tracker</a>
+        <a href="file:///Users/ryan/Downloads/graves-disease-intelligence_4.html#sources" class="nav-link">Sources</a>
+        <button id="themeToggle" type="button" class="theme-toggle">● Dark mode</button>
+      </nav>
+    </div>
+
+<div class="hero-grid">
+      <div>
+        <div class="eyebrow"><span class="rule"></span> Setting a New Course</div>
+        <h1 class="hero">Graves' Disease Regulatory &amp; Competitive Intelligence</h1>
+        <p class="hero-sub">Every autoantibody stimulating a TSH receptor is a target. This dashboard tracks who's closest to shutting that signal off — and getting a drug to market because of it.</p>
+        <div class="refresh-line"><span class="dot"></span> LIVE_QUERY · clinical, regulatory, literature &amp; news panels refresh automatically every 24h · <span id="lastRefreshed">last refreshed Jul 13, 2026 · 10:34 AM</span> · <button id="refreshBtn" type="button">Refresh now</button></div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="burst-ring" style="width:340px;height:340px;"></div>
+        <div class="burst-ring" style="width:260px;height:260px;"></div>
+        <div class="burst-ring" style="width:180px;height:180px;"></div>
+        <svg viewBox="0 0 300 260" width="260" height="225" style="position:relative; z-index:2;">
+          <defs>
+            <radialgradient id="attackGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#E5573B" stop-opacity="0.55"></stop>
+              <stop offset="100%" stop-color="#E5573B" stop-opacity="0"></stop>
+            </radialgradient>
+            <radialgradient id="calmGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#58BD2B" stop-opacity="0.55"></stop>
+              <stop offset="100%" stop-color="#58BD2B" stop-opacity="0"></stop>
+            </radialgradient>
+          </defs>
+
+          <circle cx="205" cy="130" r="60" fill="url(#attackGlow)" class="glow-attack"></circle>
+          <circle cx="205" cy="130" r="60" fill="url(#calmGlow)" class="glow-calm"></circle>
+
+          <circle class="pulse-ring" cx="205" cy="130" r="20" fill="none" stroke="#E5573B" stroke-width="1.5"></circle>
+          <circle class="pulse-ring" cx="205" cy="130" r="20" fill="none" stroke="#E5573B" stroke-width="1.5" style="animation-delay:.7s"></circle>
+
+          <path d="M60 20 Q 40 130 60 240" fill="none" stroke="#B9C9E6" stroke-width="2" opacity="0.5"></path>
+          <path d="M75 20 Q 55 130 75 240" fill="none" stroke="#B9C9E6" stroke-width="1" opacity="0.3"></path>
+          <circle cx="205" cy="130" r="13" fill="#0B2C63" stroke="#B9C9E6" stroke-width="1.5"></circle>
+          <text x="205" y="134" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#B9C9E6" font-weight="600">TSHR</text>
+
+          <g class="antibody autoab">
+            <line x1="205" y1="130" x2="150" y2="90" stroke="#E5573B" stroke-width="4" stroke-linecap="round"></line>
+            <line x1="150" y1="90" x2="120" y2="60" stroke="#E5573B" stroke-width="4" stroke-linecap="round"></line>
+            <line x1="150" y1="90" x2="120" y2="120" stroke="#E5573B" stroke-width="4" stroke-linecap="round"></line>
+          </g>
+
+          <g class="antibody therapy">
+            <line x1="205" y1="130" x2="150" y2="90" stroke="#58BD2B" stroke-width="4" stroke-linecap="round"></line>
+            <line x1="150" y1="90" x2="120" y2="60" stroke="#58BD2B" stroke-width="4" stroke-linecap="round"></line>
+            <line x1="150" y1="90" x2="120" y2="120" stroke="#58BD2B" stroke-width="4" stroke-linecap="round"></line>
+          </g>
+
+          <text x="205" y="220" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#93A9CE" class="phase-label phase-attack">autoantibody binds</text>
+          <text x="205" y="220" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#93A9CE" class="phase-label phase-calm">therapy displaces it</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="stats" id="statGrid">
+      <div class="stat"><div class="label">Registered trials</div><div class="value" id="statTrials">100</div><div class="sub" id="statTrialsSub">69 recruiting in latest pull</div></div>
+      <div class="stat"><div class="label">Approved therapies</div><div class="value" id="statApproved">15</div><div class="sub" id="statApprovedSub">with Graves' disease in the FDA label</div></div>
+      <div class="stat"><div class="label">Publications</div><div class="value" id="statPubs">22,129</div><div class="sub" id="statPubsSub">indexed in Europe PMC</div></div>
+      <div class="stat"><div class="label">Companies tracked</div><div class="value">5</div><div class="sub">In this week's competitive set</div></div>
+    </div>
+  </div>
+
+</header>
+
+<div class="disclaimer-bar">
+  <div class="wrap">Tracking <b>Graves' Disease</b> (including thyroid eye disease / Graves' orbitopathy). For internal research and competitive-intelligence use only. Not medical advice, and not for promotional use. All records link to their original public source.</div>
+</div>
+
+<main>
+  <div class="wrap">
+
+<!-- CLINICAL TRIALS -->
+    <section id="dashboard" class="reveal in">
+      <div class="section-head">
+        <div class="section-head-left">
+          <div class="section-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6.5L4.5 18a2 2 0 0 0 1.8 2.9h11.4a2 2 0 0 0 1.8-2.9L15 8.5V2"></path><path d="M9 2h6"></path><path d="M7.5 15h9"></path></svg>
+          </div>
+          <div>
+            <div class="section-tag">01 · Clinical development</div>
+            <h2 class="section-title">Trial Landscape</h2>
+          </div>
+        </div>
+      </div>
+      <div class="source-line">Source: <a href="https://clinicaltrials.gov/" target="_blank" rel="noopener">ClinicalTrials.gov</a> · U.S. National Library of Medicine · Live query on page load</div>
+
+      <div class="filters">
+        <select class="filter" id="phaseFilter">
+          <option value="">All phases</option>
+          <option value="PHASE3">Phase 3</option>
+          <option value="PHASE2">Phase 2</option>
+          <option value="PHASE1">Phase 1</option>
+          <option value="PHASE4">Phase 4</option>
+        </select>
+        <select class="filter" id="statusFilter">
+          <option value="">All statuses</option>
+          <option value="RECRUITING">Recruiting</option>
+          <option value="ACTIVE_NOT_RECRUITING">Active / enrolling</option>
+          <option value="COMPLETED">Completed</option>
+          <option value="TERMINATED,WITHDRAWN,SUSPENDED">Terminated / withdrawn</option>
+        </select>
+        <span class="count-pill" id="trialCount">100 shown</span>
+      </div>
+
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr><th>Trial</th><th>Phase</th><th>Status</th><th>Sponsor</th><th>Enroll.</th><th>Updated</th></tr>
+          </thead>
+          <tbody id="trialBody"><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07661056" target="_blank" rel="noopener">Study to Determine if BHV-1300 is Effective and Safe in Adults With Graves' Disease</a><span class="nct">NCT07661056</span></td>
+      <td>P3</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Biohaven Therapeutics Ltd.</td>
+      <td>300</td>
+      <td>Jul 9, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06401044" target="_blank" rel="noopener">A Study of AMG 732 in Healthy Participants and Participants With Thyroid Eye Disease</a><span class="nct">NCT06401044</span></td>
+      <td>P1/P2</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Amgen</td>
+      <td>88</td>
+      <td>Jul 9, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07018323" target="_blank" rel="noopener">A Study to Assess the Efficacy, Safety, and Tolerability of IMVT-1402 as Treatment for Adult Participants With Graves' Disease</a><span class="nct">NCT07018323</span></td>
+      <td>P2</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Immunovant Sciences GmbH</td>
+      <td>210</td>
+      <td>Jul 9, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06727604" target="_blank" rel="noopener">A Study to Assess the Efficacy, Safety, and Tolerability of IMVT-1402 as Treatment for Adult Participants With Graves' Disease</a><span class="nct">NCT06727604</span></td>
+      <td>P2</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Immunovant Sciences GmbH</td>
+      <td>240</td>
+      <td>Jul 9, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07596849" target="_blank" rel="noopener">A Study to Assess Efficacy and Safety of Efgartigimod PH20 SC PFS in Adult Participants With Graves' Disease.</a><span class="nct">NCT07596849</span></td>
+      <td>P3</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>argenx</td>
+      <td>230</td>
+      <td>Jul 7, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07570316" target="_blank" rel="noopener">A Study to Assess Efficacy and Safety of Efgartigimod PH20 SC PFS in Adult Participants With Graves' Disease</a><span class="nct">NCT07570316</span></td>
+      <td>P3</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>argenx</td>
+      <td>230</td>
+      <td>Jul 7, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06248619" target="_blank" rel="noopener">A Trial to Investigate Teprotumumab Subcutaneous Administration Compared With Placebo in Male and Female Adult Participants With Moderate-to-severe Active Thyroid Eye Disease</a><span class="nct">NCT06248619</span></td>
+      <td>P3</td>
+      <td><span class="badge active">Active / enrolling</span></td>
+      <td>Amgen</td>
+      <td>89</td>
+      <td>Jul 6, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06984627" target="_blank" rel="noopener">A Study to Investigate the Efficacy and Safety of Rilzabrutinib in Adult Participants With Graves' Disease</a><span class="nct">NCT06984627</span></td>
+      <td>P2</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Sanofi</td>
+      <td>30</td>
+      <td>Jul 6, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07682896" target="_blank" rel="noopener">Evaluation of YB-101 for Safety, Tolerability, Pharmacokinetics, and Efficacy in Graves' Disease</a><span class="nct">NCT07682896</span></td>
+      <td>P2</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Yarrow Bioscience, Inc.</td>
+      <td>232</td>
+      <td>Jul 5, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07305818" target="_blank" rel="noopener">NEXUS Study: A Study to Test Single and Multiple Doses of MER511 Given to Adults With Graves' Disease</a><span class="nct">NCT07305818</span></td>
+      <td>P1</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Merida Biosciences</td>
+      <td>100</td>
+      <td>Jun 30, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07438405" target="_blank" rel="noopener">An Open-label, Rollover Trial to Evaluate the Efficacy and Safety of AMG 732 in Participants With Thyroid Eye Disease</a><span class="nct">NCT07438405</span></td>
+      <td>P2</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Amgen</td>
+      <td>30</td>
+      <td>Jun 25, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07155668" target="_blank" rel="noopener">A Safety, Tolerability and Pharmacokinetics Study of VRDN-003 in Participants With Thyroid Eye Disease (TED)</a><span class="nct">NCT07155668</span></td>
+      <td>P3</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Viridian Therapeutics, Inc.</td>
+      <td>87</td>
+      <td>Jun 24, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07286006" target="_blank" rel="noopener">A Long-Term Extension Study of IMVT-1402 in Adult Participants With Graves' Disease (GD)</a><span class="nct">NCT07286006</span></td>
+      <td>P2</td>
+      <td><span class="badge other">ENROLLING BY INVITATION</span></td>
+      <td>Immunovant Sciences GmbH</td>
+      <td>372</td>
+      <td>Jun 22, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07164079" target="_blank" rel="noopener">Rubus Sanctus (Wild Blackberry) Root Extract as a Dietary Supplement for Graves' Disease</a><span class="nct">NCT07164079</span></td>
+      <td>N/A</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Betul Uner</td>
+      <td>42</td>
+      <td>Jun 15, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06557850" target="_blank" rel="noopener">A Trial Investigating Lu AG22515 in Adult Participants With Moderate-to-Severe Thyroid Eye Disease</a><span class="nct">NCT06557850</span></td>
+      <td>P1</td>
+      <td><span class="badge active">Active / enrolling</span></td>
+      <td>H. Lundbeck A/S</td>
+      <td>20</td>
+      <td>Jun 11, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07622108" target="_blank" rel="noopener">Treatment of Active Thyroid Eye Disease With MHB018A in a Randomized, Placebo-Controlled Study</a><span class="nct">NCT07622108</span></td>
+      <td>P3</td>
+      <td><span class="badge notyet">Not yet recruiting</span></td>
+      <td>Minghui Pharmaceutical (Hangzhou) Ltd</td>
+      <td>84</td>
+      <td>Jun 3, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07622121" target="_blank" rel="noopener">Treatment of Chronic Thyroid Eye Disease With MHB018A</a><span class="nct">NCT07622121</span></td>
+      <td>P3</td>
+      <td><span class="badge notyet">Not yet recruiting</span></td>
+      <td>Minghui Pharmaceutical (Hangzhou) Ltd</td>
+      <td>135</td>
+      <td>Jun 3, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06367517" target="_blank" rel="noopener">Tocilizumab in Corticosteroid-Resistant Graves' Orbitopathy (Thyroid Eye Disease)</a><span class="nct">NCT06367517</span></td>
+      <td>N/A</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Medical University of Warsaw</td>
+      <td>32</td>
+      <td>Jun 3, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07620405" target="_blank" rel="noopener">Open-Label Extension Study of MHB018A in Patients With Thyroid Eye Disease</a><span class="nct">NCT07620405</span></td>
+      <td>P3</td>
+      <td><span class="badge notyet">Not yet recruiting</span></td>
+      <td>Minghui Pharmaceutical (Hangzhou) Ltd</td>
+      <td>219</td>
+      <td>Jun 3, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07623993" target="_blank" rel="noopener">Prospective Observational Study of Smartphone-Based AI Self-Monitoring During Non-Surgical Treatment for Thyroid Eye Disease (THYROSCOPE)</a><span class="nct">NCT07623993</span></td>
+      <td>N/A</td>
+      <td><span class="badge notyet">Not yet recruiting</span></td>
+      <td>THYROSCOPE INC.</td>
+      <td>200</td>
+      <td>Jun 2, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07622368" target="_blank" rel="noopener">A Study of IBI3031 in Participants With Thyroid Eye Disease</a><span class="nct">NCT07622368</span></td>
+      <td>P1</td>
+      <td><span class="badge notyet">Not yet recruiting</span></td>
+      <td>Innovent Biologics (Suzhou) Co. Ltd.</td>
+      <td>66</td>
+      <td>Jun 2, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07623837" target="_blank" rel="noopener">Clinical Validation of AI-Based Quantitative Eye Movement Analysis From Smartphone 9-Gaze Videos (Glandy EOM)</a><span class="nct">NCT07623837</span></td>
+      <td>N/A</td>
+      <td><span class="badge notyet">Not yet recruiting</span></td>
+      <td>THYROSCOPE INC.</td>
+      <td>1000</td>
+      <td>Jun 2, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT04662190" target="_blank" rel="noopener">Evaluation of the Efficacy and Safety of 3D Printing for Orbital Surgery.</a><span class="nct">NCT04662190</span></td>
+      <td>N/A</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Althaia Xarxa Assistencial Universitària de Manresa</td>
+      <td>12</td>
+      <td>May 31, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07017907" target="_blank" rel="noopener">Evaluating an AI Tool for Detecting Thyrotoxic States</a><span class="nct">NCT07017907</span></td>
+      <td>N/A</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>THYROSCOPE INC.</td>
+      <td>15</td>
+      <td>May 31, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06812325" target="_blank" rel="noopener">A Safety and Tolerability Study of VRDN-003 in Participants With Thyroid Eye Disease (TED)</a><span class="nct">NCT06812325</span></td>
+      <td>P3</td>
+      <td><span class="badge active">Active / enrolling</span></td>
+      <td>Viridian Therapeutics, Inc.</td>
+      <td>320</td>
+      <td>May 21, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06980649" target="_blank" rel="noopener">Study of BHV-1300 in Graves' Disease</a><span class="nct">NCT06980649</span></td>
+      <td>P1</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Biohaven Therapeutics Ltd.</td>
+      <td>15</td>
+      <td>May 21, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06625398" target="_blank" rel="noopener">An Efficacy, Safety, and Tolerability Study of VRDN-003 in Participants With Chronic Thyroid Eye Disease (TED)</a><span class="nct">NCT06625398</span></td>
+      <td>P3</td>
+      <td><span class="badge active">Active / enrolling</span></td>
+      <td>Viridian Therapeutics, Inc.</td>
+      <td>204</td>
+      <td>May 18, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07597200" target="_blank" rel="noopener">A Clinical Study of Cizutamig in Thyroid Eye Disease</a><span class="nct">NCT07597200</span></td>
+      <td>P1</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Candid Therapeutics</td>
+      <td>38</td>
+      <td>May 18, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07594912" target="_blank" rel="noopener">Teprotumumab N01 Versus Methylprednisolone After Urgent Orbital Decompression for Dysthyroid Optic Neuropathy</a><span class="nct">NCT07594912</span></td>
+      <td>P2</td>
+      <td><span class="badge notyet">Not yet recruiting</span></td>
+      <td>Sun Yat-sen University</td>
+      <td>60</td>
+      <td>May 18, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06106828" target="_blank" rel="noopener">A Study to Evaluate the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of Satralizumab in Participants With Thyroid Eye Disease</a><span class="nct">NCT06106828</span></td>
+      <td>P3</td>
+      <td><span class="badge active">Active / enrolling</span></td>
+      <td>Hoffmann-La Roche</td>
+      <td>127</td>
+      <td>May 13, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT05987423" target="_blank" rel="noopener">Study to Evaluate the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of Satralizumab in Participants With Thyroid Eye Disease</a><span class="nct">NCT05987423</span></td>
+      <td>P3</td>
+      <td><span class="badge active">Active / enrolling</span></td>
+      <td>Hoffmann-La Roche</td>
+      <td>131</td>
+      <td>May 4, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06126783" target="_blank" rel="noopener">A Multicenter, Open-label Extension Study Evaluating the Efficacy and Safety of IBI311 in Subjects With Thyroid Eye Disease</a><span class="nct">NCT06126783</span></td>
+      <td>P3</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Innovent Biologics (Suzhou) Co. Ltd.</td>
+      <td>91</td>
+      <td>Apr 30, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06179875" target="_blank" rel="noopener">An Open-label Study (OLE) for Non-responders of VRDN-001-101 (NCT05176639) and VRDN-001-301 (NCT06021054)</a><span class="nct">NCT06179875</span></td>
+      <td>P3</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Viridian Therapeutics, Inc.</td>
+      <td>143</td>
+      <td>Apr 29, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07400757" target="_blank" rel="noopener">Statin and Vitamin D Treatment in Patients With Thyroid Eye Disease</a><span class="nct">NCT07400757</span></td>
+      <td>N/A</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Taipei Veterans General Hospital, Taiwan</td>
+      <td>120</td>
+      <td>Apr 29, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06384547" target="_blank" rel="noopener">A Randomized, Controlled, Safety and Tolerability Study of VRDN-001 in Participants With Thyroid Eye Disease (TED)</a><span class="nct">NCT06384547</span></td>
+      <td>P3</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Viridian Therapeutics, Inc.</td>
+      <td>231</td>
+      <td>Apr 29, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT05517447" target="_blank" rel="noopener">Extension Study to Assess Batoclimab in Participants With Thyroid Eye Disease</a><span class="nct">NCT05517447</span></td>
+      <td>P3</td>
+      <td><span class="badge terminated">Terminated</span></td>
+      <td>Immunovant Sciences GmbH</td>
+      <td>109</td>
+      <td>Apr 28, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07547930" target="_blank" rel="noopener">Tofacitinib for Glucocorticoid-Resistant Moderate-to-Severe Thyroid Eye Disease</a><span class="nct">NCT07547930</span></td>
+      <td>P2</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>The First Affiliated Hospital of Xiamen University</td>
+      <td>8</td>
+      <td>Apr 28, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06088979" target="_blank" rel="noopener">A Study to Investigate Efficacy and Safety of TOUR006 in Participants 18 to 80 Years of Age With Thyroid Eye Disease</a><span class="nct">NCT06088979</span></td>
+      <td>P2</td>
+      <td><span class="badge active">Active / enrolling</span></td>
+      <td>Tourmaline Bio, Inc., a Novartis Company</td>
+      <td>79</td>
+      <td>Apr 22, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07544290" target="_blank" rel="noopener">Autoimmune Hyperthyroidism in Prepubertal Children</a><span class="nct">NCT07544290</span></td>
+      <td>N/A</td>
+      <td><span class="badge other">ENROLLING BY INVITATION</span></td>
+      <td>IRCCS Ospedale San Raffaele</td>
+      <td>100</td>
+      <td>Apr 21, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT04737330" target="_blank" rel="noopener">A Study of the Efficacy and Safety of Secukinumab 300 mg in Patients With Thyroid Eye Disease (TED)</a><span class="nct">NCT04737330</span></td>
+      <td>P3</td>
+      <td><span class="badge terminated">Terminated</span></td>
+      <td>Novartis Pharmaceuticals</td>
+      <td>28</td>
+      <td>Apr 14, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06625411" target="_blank" rel="noopener">An Efficacy, Safety, and Tolerability Study of VRDN-003 in Participants With Active Thyroid Eye Disease (TED)</a><span class="nct">NCT06625411</span></td>
+      <td>P3</td>
+      <td><span class="badge active">Active / enrolling</span></td>
+      <td>Viridian Therapeutics, Inc.</td>
+      <td>132</td>
+      <td>Apr 13, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06921304" target="_blank" rel="noopener">BASE-DIET: a Study on Nutritional Intervention in Patients With Graves' Disease</a><span class="nct">NCT06921304</span></td>
+      <td>N/A</td>
+      <td><span class="badge active">Active / enrolling</span></td>
+      <td>Istituti Clinici Scientifici Maugeri SpA</td>
+      <td>54</td>
+      <td>Apr 8, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06989918" target="_blank" rel="noopener">MHB018A Treatment in Patients With Active Thyroid Eye Disease</a><span class="nct">NCT06989918</span></td>
+      <td>P3</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Minghui Pharmaceutical (Hangzhou) Ltd</td>
+      <td>108</td>
+      <td>Apr 1, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT05524571" target="_blank" rel="noopener">Study to Assess Batoclimab in Participants With Active Thyroid Eye Disease</a><span class="nct">NCT05524571</span></td>
+      <td>P3</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Immunovant Sciences GmbH</td>
+      <td>86</td>
+      <td>Mar 31, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06467435" target="_blank" rel="noopener">Evaluation of K9 in Subjects With Thyroid Eye Disease (TED)</a><span class="nct">NCT06467435</span></td>
+      <td>P1</td>
+      <td><span class="badge terminated">Terminated</span></td>
+      <td>Peter Timoney</td>
+      <td>4</td>
+      <td>Mar 31, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07262476" target="_blank" rel="noopener">Open-Label Extension Study of MHB018A in Subjects With Thyroid Eye Disease</a><span class="nct">NCT07262476</span></td>
+      <td>P3</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Minghui Pharmaceutical (Hangzhou) Ltd</td>
+      <td>258</td>
+      <td>Mar 29, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07257185" target="_blank" rel="noopener">MHB018A Treatment in Patients With Chronic Thyroid Eye Disease</a><span class="nct">NCT07257185</span></td>
+      <td>P3</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Minghui Pharmaceutical (Hangzhou) Ltd</td>
+      <td>150</td>
+      <td>Mar 29, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT05012033" target="_blank" rel="noopener">Evaluation of High Dose Prednisolone Pharmacokinetics in the Acute and Chronic Setting</a><span class="nct">NCT05012033</span></td>
+      <td>N/A</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Imperial College London</td>
+      <td>120</td>
+      <td>Mar 26, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06269393" target="_blank" rel="noopener">A Study of IBI311 in Subjects With Steroid-resistant, Thyroid Associated Ophthalmopathy</a><span class="nct">NCT06269393</span></td>
+      <td>P3</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Peking University People's Hospital</td>
+      <td>53</td>
+      <td>Mar 23, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07333677" target="_blank" rel="noopener">In Vivo CAR-T for Refractory Graves' Disease</a><span class="nct">NCT07333677</span></td>
+      <td>EARLY_P1</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Shanghai Zhongshan Hospital</td>
+      <td>5</td>
+      <td>Mar 18, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07480720" target="_blank" rel="noopener">Systemic Inflammation, Thyroid Autoimmunity and Neuroretinal Changes in Graves Disease</a><span class="nct">NCT07480720</span></td>
+      <td>N/A</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Elazıg Fethi Sekin Sehir Hastanesi</td>
+      <td>100</td>
+      <td>Mar 17, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06307613" target="_blank" rel="noopener">A Study of Efgartigimod PH20 SC Given by Prefilled Syringe in Adults With Thyroid Eye Disease</a><span class="nct">NCT06307613</span></td>
+      <td>P3</td>
+      <td><span class="badge terminated">Terminated</span></td>
+      <td>argenx</td>
+      <td>102</td>
+      <td>Mar 15, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07472062" target="_blank" rel="noopener">Development of a Non-Invasive Prognostic Test for Graves Orbitopathy</a><span class="nct">NCT07472062</span></td>
+      <td>N/A</td>
+      <td><span class="badge active">Active / enrolling</span></td>
+      <td>University Hospital, Ghent</td>
+      <td>90</td>
+      <td>Mar 15, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07471997" target="_blank" rel="noopener">Triamcinolone Acetonide Injection for Upper Eyelid Retraction in Thyroid Eye Disease</a><span class="nct">NCT07471997</span></td>
+      <td>N/A</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Instituto de Oftalmología Fundación Conde de Valenciana</td>
+      <td>15</td>
+      <td>Mar 15, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06307626" target="_blank" rel="noopener">A Study of Efgartigimod PH20 SC Given by Prefilled Syringe in Adults With Thyroid Eye Disease.</a><span class="nct">NCT06307626</span></td>
+      <td>P3</td>
+      <td><span class="badge terminated">Terminated</span></td>
+      <td>argenx</td>
+      <td>105</td>
+      <td>Mar 15, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07462130" target="_blank" rel="noopener">An Efficacy and Safety Study of NTB003 in Participants With Thyroid Eye Disease (TED)</a><span class="nct">NCT07462130</span></td>
+      <td>P1/P2</td>
+      <td><span class="badge notyet">Not yet recruiting</span></td>
+      <td>Nanjing Chia-tai Tianqing Pharmaceutical</td>
+      <td>74</td>
+      <td>Mar 9, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT06226545" target="_blank" rel="noopener">A Study to Evaluate the Efficacy and Safety of LASN01 in Patients With Thyroid Eye Disease</a><span class="nct">NCT06226545</span></td>
+      <td>P2</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Lassen Therapeutics Inc.</td>
+      <td>41</td>
+      <td>Mar 8, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07444190" target="_blank" rel="noopener">Psychological Burden of Thyroid Eye Disease</a><span class="nct">NCT07444190</span></td>
+      <td>N/A</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Thomas Jefferson University</td>
+      <td>20</td>
+      <td>Mar 1, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07142642" target="_blank" rel="noopener">A Study to Evaluate Pharmacokinetics, Safety, and Tolerability of Teprotumumab (AMG 632) Administered Intravenously in Healthy Chinese Participants</a><span class="nct">NCT07142642</span></td>
+      <td>P1</td>
+      <td><span class="badge completed">Completed</span></td>
+      <td>Amgen</td>
+      <td>20</td>
+      <td>Feb 26, 2026</td>
+    </tr><tr>
+      <td><a href="https://clinicaltrials.gov/study/NCT07423013" target="_blank" rel="noopener">Evaluating the Efficacy and Safety of Teprotumumab N01 in Patients With Thyroid Eye Disease.</a><span class="nct">NCT07423013</span></td>
+      <td>N/A</td>
+      <td><span class="badge recruiting">Recruiting</span></td>
+      <td>Peking University Third Hospital</td>
+      <td>50</td>
+      <td>Feb 19, 2026</td>
+    </tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- APPROVED THERAPIES -->
+    <section class="reveal band in">
+      <div class="section-head">
+        <div class="section-head-left">
+          <div class="section-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 8.7 8 11 4.6-2.3 8-6 8-11V5z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          </div>
+          <div>
+            <div class="section-tag">02 · Regulatory</div>
+            <h2 class="section-title">Approved Therapies</h2>
+          </div>
+        </div>
+      </div>
+      <div class="source-line">Source: <a href="https://open.fda.gov/" target="_blank" rel="noopener">openFDA</a> · U.S. Food and Drug Administration · Live query on page load</div>
+      <div class="table-card">
+        <table>
+          <thead><tr><th>Product</th><th>Applicant</th><th>Route</th><th>Marketing Status</th></tr></thead>
+          <tbody id="fdaBody"><tr>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+      </tr><tr>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+      </tr><tr>
+        <td>Methimazole</td>
+        <td>AiPing Pharmaceutical, Inc.</td>
+        <td>ORAL</td>
+        <td>HUMAN PRESCRIPTION DRUG</td>
+      </tr><tr>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+      </tr><tr>
+        <td>Methimazole</td>
+        <td>Strides Pharma Science Limited</td>
+        <td>ORAL</td>
+        <td>HUMAN PRESCRIPTION DRUG</td>
+      </tr><tr>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+      </tr><tr>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+      </tr><tr>
+        <td>Methimazole</td>
+        <td>Bionpharma Inc.</td>
+        <td>ORAL</td>
+        <td>HUMAN PRESCRIPTION DRUG</td>
+      </tr><tr>
+        <td>Methimazole</td>
+        <td>Bryant Ranch Prepack</td>
+        <td>ORAL</td>
+        <td>HUMAN PRESCRIPTION DRUG</td>
+      </tr><tr>
+        <td>Methimazole</td>
+        <td>Upsher-Smith Laboratories, LLC</td>
+        <td>ORAL</td>
+        <td>HUMAN PRESCRIPTION DRUG</td>
+      </tr><tr>
+        <td>Methimazole</td>
+        <td>Preferred Pharmaceuticals Inc.</td>
+        <td>ORAL</td>
+        <td>HUMAN PRESCRIPTION DRUG</td>
+      </tr><tr>
+        <td>Methimazole</td>
+        <td>Preferred Pharmaceuticals Inc.</td>
+        <td>ORAL</td>
+        <td>HUMAN PRESCRIPTION DRUG</td>
+      </tr><tr>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+      </tr><tr>
+        <td>Methimazole</td>
+        <td>Rising Pharma Holdings, Inc.</td>
+        <td>ORAL</td>
+        <td>HUMAN PRESCRIPTION DRUG</td>
+      </tr><tr>
+        <td>Methimazole</td>
+        <td>REMEDYREPACK INC.</td>
+        <td>ORAL</td>
+        <td>HUMAN PRESCRIPTION DRUG</td>
+      </tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="reveal in">
+      <div class="section-head">
+        <div class="section-head-left">
+          <div class="section-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h6"></path><path d="M8 13h8M8 17h5"></path></svg>
+          </div>
+          <div>
+            <div class="section-tag">03 · Evidence</div>
+            <h2 class="section-title">Latest Publications &amp; Preprints</h2>
+          </div>
+        </div>
+      </div>
+      <div class="source-line">Source: <a href="https://europepmc.org/" target="_blank" rel="noopener">Europe PMC</a> · EMBL-EBI (indexes PubMed + preprints) · Live query on page load</div>
+      <div class="card-grid" id="pubGrid"><div class="doc-card">
+        <span class="date">2026-03-09</span>
+        <p class="title"><a href="https://doi.org/10.1080/0886022x.2026.2637355" target="_blank" rel="noopener">A nine-gene diagnostic model for IgA nephropathy based on multi-cohort machine learning: integrating gene expression and immunohistochemical validation.</a></p>
+        <div class="meta">Ge Y,  Jiang X,  Shu J,  Liu X, et al. — Ren Fail</div>
+      </div><div class="doc-card">
+        <span class="date">2026-03-09</span>
+        <p class="title"><a href="https://doi.org/10.1080/21645515.2026.2638068" target="_blank" rel="noopener">Real world incidence, predictors and outcomes of endocrine immune-related adverse events following immune checkpoint inhibitors.</a></p>
+        <div class="meta">Tan S,  Wang Y,  Cai Y,  Guo H, et al. — Hum Vaccin Immunother</div>
+      </div><div class="doc-card">
+        <span class="date">2025-12-27</span>
+        <p class="title"><a href="https://doi.org/10.1080/19490976.2025.2607076" target="_blank" rel="noopener">The role of gut microbiome in aging-associated diseases: where do we stand now and how technology will transform the future.</a></p>
+        <div class="meta">Aldriwesh MG,  Alotibi RS,  Alqurainy N,  Alrabiah S, et al. — Gut Microbes</div>
+      </div><div class="doc-card">
+        <span class="date">2026-07-13</span>
+        <p class="title"><a href="https://doi.org/10.1210/jcemcr/luag186" target="_blank" rel="noopener">Thyroid eye disease with teprotumumab-related hyperglycemia associated with increased growth hormone secretion. </a></p>
+        <div class="meta">Sugawa K,  Hataya Y,  Murabe K,  Fujimoto K, et al. — JCEM Case Rep</div>
+      </div><div class="doc-card">
+        <span class="date">2026-05-26</span>
+        <p class="title"><a href="https://doi.org/10.1016/j.clinthera.2026.04.019" target="_blank" rel="noopener">Noninvasive Biomarkers for Graves' Orbitopathy: Clinical Relevance of Circulating PAI-1, TGF-β and IGF-1R.</a></p>
+        <div class="meta">Leszczyńska D,  Pomichter B,  Szelachowska M,  Buczyńska-Backiel A, et al. — Clin Ther</div>
+      </div><div class="doc-card">
+        <span class="date">2026-04-02</span>
+        <p class="title"><a href="https://doi.org/10.1016/j.amjsurg.2026.116964" target="_blank" rel="noopener">Outcomes of outpatient thyroidectomy for high-risk patients: A single-site retrospective cohort study.</a></p>
+        <div class="meta">Boudreau E,  Jo A,  Newton LE,  Wright A, et al. — Am J Surg</div>
+      </div><div class="doc-card">
+        <span class="date">2026-07-10</span>
+        <p class="title"><a href="https://doi.org/10.1007/s12020-026-04700-w" target="_blank" rel="noopener">Management of Graves' Disease in Chinese Children and adolescents: A survey of current clinical practice.</a></p>
+        <div class="meta">Li Y,  Gu Y,  Chen JJ,  Song YN, et al. — Endocrine</div>
+      </div><div class="doc-card">
+        <span class="date">2026-07-09</span>
+        <p class="title"><a href="https://doi.org/10.1080/07435800.2026.2701045" target="_blank" rel="noopener">Impact of antithyroid drug duration on radioactive iodine therapy efficacy in Graves' disease in Japan: a propensity score-matched analysis using thyroid weight-based outcomes.</a></p>
+        <div class="meta">Tachibana S,  Ohara T,  Nagayama Y,  Fukuda T, et al. — Endocr Res</div>
+      </div><div class="doc-card">
+        <span class="date">2026-07-01</span>
+        <p class="title"><a href="https://doi.org/10.1016/j.clinimag.2026.110880" target="_blank" rel="noopener">I saw the "thyroid inferno" sign: A fiery Doppler signature of Graves' disease.</a></p>
+        <div class="meta">Womble T,  Heba ER. — Clin Imaging</div>
+      </div><div class="doc-card">
+        <span class="date">2026-07-01</span>
+        <p class="title"><a href="https://doi.org/10.1002/ccr3.73055" target="_blank" rel="noopener">Graves' Disease Presenting as Refractory Panic Attacks: Diagnostic Clarification Through Thyroid Scintigraphy.</a></p>
+        <div class="meta">Gholami MS. — Clin Case Rep</div>
+      </div></div>
+    </section>
+
+    <!-- COMPANY TRACKER -->
+    <section id="companies" class="reveal band in">
+      <div class="section-head">
+        <div class="section-head-left">
+          <div class="section-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"></path><path d="M5 4h13l-3 4 3 4H5"></path></svg>
+          </div>
+          <div>
+            <div class="section-tag">04 · Competitive landscape</div>
+            <h2 class="section-title">Race to Market</h2>
+          </div>
+        </div>
+      </div>
+      <div class="source-line">Curated from company disclosures, SEC/press filings and ClinicalTrials.gov · Manually refreshed weekly · <span class="asOfInline">Jul 13, 2026</span></div>
+
+      <div class="mech-map">
+        <div class="mech-map-title">Where each drug class intervenes</div>
+        <div class="mech-flow">
+          <div class="mech-step">
+            <div class="mech-icon tint-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg></div>
+            <div class="mech-label">B cell</div>
+            <div class="mech-sub">makes autoantibody</div>
+          </div>
+          <div class="mech-arrow">→<span class="mech-pill" style="background:var(--tint-amber);color:var(--tint-amber-text);">BTK inhibitors</span></div>
+          <div class="mech-step">
+            <div class="mech-icon tint-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 7v4l7 4 7-4V7z"></path><path d="M5 11v6l7 4 7-4v-6"></path></svg></div>
+            <div class="mech-label">TRAb (IgG)</div>
+            <div class="mech-sub">circulates in blood</div>
+          </div>
+          <div class="mech-arrow">→<span class="mech-pill" style="background:var(--tint-blue);color:var(--tint-blue-text);">FcRn degraders</span></div>
+          <div class="mech-step">
+            <div class="mech-icon tint-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M9 12h6M12 9v6"></path></svg></div>
+            <div class="mech-label">TSH receptor</div>
+            <div class="mech-sub">on thyroid cell</div>
+          </div>
+          <div class="mech-arrow">→</div>
+          <div class="mech-step">
+            <div class="mech-icon tint-coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-7 4 14 2-7h6"></path></svg></div>
+            <div class="mech-label">Hormone surge + orbital inflammation</div>
+            <div class="mech-sub" style="visibility:hidden;">.</div>
+          </div>
+        </div>
+        <div class="mech-map-foot"><span class="mech-pill" style="background:var(--tint-coral);color:var(--tint-coral-text);">IGF-1R antibodies</span> act at the eye-tissue co-receptor driving thyroid eye disease, downstream of the TSH-receptor step.</div>
+      </div>
+
+      <div class="tracker" id="trackerList"><div class="track-row reveal in">
+      <div class="track-id">
+        <span class="moa-pill" style="background:#E5573B1A; color:#E5573B;">IGF-1R</span>
+        <p class="company">Viridian Therapeutics</p>
+        <p class="drug">Veligrotug (Lumvoa™)</p>
+        <div class="mech">Anti-IGF-1R monoclonal antibody, IV</div>
+      </div>
+      <div>
+        <div class="stage-track">
+          <div class="stage-bar">
+            <div class="stage-fill" style="width:100%; background:#E5573B;"></div>
+          </div>
+          <div class="stage-marker" style="left:100%; background:#E5573B; color:#E5573B;"></div>
+        </div>
+        <div class="stage-labels"><span class="reached">Discovery</span><span class="reached">Preclinical</span><span class="reached">Phase 1</span><span class="reached">Phase 2</span><span class="reached">Phase 3</span><span class="reached">Filed</span><span class="reached">Approved</span></div>
+        <div class="catalyst-note"><b>Next catalyst</b>FDA approved 26 Jun 2026 as Lumvoa™; commercial launch underway. Subcutaneous follow-on VRDN-003 in REVEAL trials for active &amp; chronic TED.</div>
+        <div class="track-src"><a href="https://gdatf.org/" target="_blank" rel="noopener">Source: GDATF news; company disclosures</a></div>
+      </div>
+    </div><div class="track-row reveal in">
+      <div class="track-id">
+        <span class="moa-pill" style="background:#0047BB1A; color:#0047BB;">FcRn</span>
+        <p class="company">Immunovant</p>
+        <p class="drug">IMVT-1402</p>
+        <div class="mech">Anti-FcRn monoclonal antibody — lowers pathogenic IgG (incl. TRAb)</div>
+      </div>
+      <div>
+        <div class="stage-track">
+          <div class="stage-bar">
+            <div class="stage-fill" style="width:66.66666666666666%; background:#0047BB;"></div>
+          </div>
+          <div class="stage-marker" style="left:66.66666666666666%; background:#0047BB; color:#0047BB;"></div>
+        </div>
+        <div class="stage-labels"><span class="reached">Discovery</span><span class="reached">Preclinical</span><span class="reached">Phase 1</span><span class="reached">Phase 2</span><span class="reached">Phase 3</span><span class="">Filed</span><span class="">Approved</span></div>
+        <div class="catalyst-note"><b>Next catalyst</b>Pivotal program ongoing (feeder studies + rollover extension); batoclimab (IMVT-1401) also in-house as a backup FcRn asset.</div>
+        <div class="track-src"><a href="https://clinicaltrials.gov/study/NCT06727604" target="_blank" rel="noopener">Source: ClinicalTrials.gov</a></div>
+      </div>
+    </div><div class="track-row reveal in">
+      <div class="track-id">
+        <span class="moa-pill" style="background:#0047BB1A; color:#0047BB;">FcRn</span>
+        <p class="company">argenx</p>
+        <p class="drug">Efgartigimod PH20 SC</p>
+        <div class="mech">Anti-FcRn antibody fragment, subcutaneous</div>
+      </div>
+      <div>
+        <div class="stage-track">
+          <div class="stage-bar">
+            <div class="stage-fill" style="width:66.66666666666666%; background:#0047BB;"></div>
+          </div>
+          <div class="stage-marker" style="left:66.66666666666666%; background:#0047BB; color:#0047BB;"></div>
+        </div>
+        <div class="stage-labels"><span class="reached">Discovery</span><span class="reached">Preclinical</span><span class="reached">Phase 1</span><span class="reached">Phase 2</span><span class="reached">Phase 3</span><span class="">Filed</span><span class="">Approved</span></div>
+        <div class="catalyst-note"><b>Next catalyst</b>VitaliThy Phase 3 (NCT07596849) tests proportion euthyroid off antithyroid drugs at week 24; already marketed as VYVGART in other indications.</div>
+        <div class="track-src"><a href="https://clinicaltrials.gov/study/NCT07596849" target="_blank" rel="noopener">Source: ClinicalTrials.gov</a></div>
+      </div>
+    </div><div class="track-row reveal in">
+      <div class="track-id">
+        <span class="moa-pill" style="background:#E5573B1A; color:#E5573B;">IGF-1R</span>
+        <p class="company">Alumis</p>
+        <p class="drug">Lonigutamab</p>
+        <div class="mech">Next-gen anti-IGF-1R antibody, subcutaneous</div>
+      </div>
+      <div>
+        <div class="stage-track">
+          <div class="stage-bar">
+            <div class="stage-fill" style="width:50%; background:#E5573B;"></div>
+          </div>
+          <div class="stage-marker" style="left:50%; background:#E5573B; color:#E5573B;"></div>
+        </div>
+        <div class="stage-labels"><span class="reached">Discovery</span><span class="reached">Preclinical</span><span class="reached">Phase 1</span><span class="reached">Phase 2</span><span class="">Phase 3</span><span class="">Filed</span><span class="">Approved</span></div>
+        <div class="catalyst-note"><b>Next catalyst</b>Positioned as a subcutaneous, more convenient challenger to IV IGF-1R therapies, aiming to retain teprotumumab-class efficacy with improved dosing.</div>
+        <div class="track-src"><a href="https://www.alumis.com/pipeline/lonigutamab/" target="_blank" rel="noopener">Source: Alumis pipeline page</a></div>
+      </div>
+    </div><div class="track-row reveal in">
+      <div class="track-id">
+        <span class="moa-pill" style="background:#9A63001A; color:#9A6300;">BTK</span>
+        <p class="company">Sanofi</p>
+        <p class="drug">Rilzabrutinib</p>
+        <div class="mech">Oral BTK inhibitor</div>
+      </div>
+      <div>
+        <div class="stage-track">
+          <div class="stage-bar">
+            <div class="stage-fill" style="width:33.33333333333333%; background:#9A6300;"></div>
+          </div>
+          <div class="stage-marker" style="left:33.33333333333333%; background:#9A6300; color:#9A6300;"></div>
+        </div>
+        <div class="stage-labels"><span class="reached">Discovery</span><span class="reached">Preclinical</span><span class="reached">Phase 1</span><span class="">Phase 2</span><span class="">Phase 3</span><span class="">Filed</span><span class="">Approved</span></div>
+        <div class="catalyst-note"><b>Next catalyst</b>Trial (NCT06984627) testing an oral, non-antibody mechanism — a differentiated route vs. the injectable FcRn/IGF-1R field.</div>
+        <div class="track-src"><a href="https://clinicaltrials.gov/study/NCT06984627" target="_blank" rel="noopener">Source: ClinicalTrials.gov</a></div>
+      </div>
+    </div></div>
+
+      <div class="legend">
+        <span class="legend-title">Mechanism key</span>
+        <span class="legend-item"><i style="background:#0047BB;"></i>FcRn — clears pathogenic IgG</span>
+        <span class="legend-item"><i style="background:#E5573B;"></i>IGF-1R — orbital co-receptor</span>
+        <span class="legend-item"><i style="background:#9A6300;"></i>BTK — blocks antibody production</span>
+      </div>
+
+      <p style="font-size:12px;color:var(--muted); margin-top:14px;">Also in early/preclinical discovery: <b>Septerna</b> (TSH-receptor-modulating small molecules) and <b>Tourmaline Bio</b> (pipeline realignment away from thyroid indications in 2025). Not exhaustive — see Weekly Brief for changes.</p>
+    </section>
+
+    <!-- WEEKLY BRIEF -->
+    <section id="brief" class="reveal in">
+      <div class="section-head">
+        <div class="section-head-left">
+          <div class="section-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a3 3 0 0 1 0 6"></path><path d="M5 10.5 12 8v6l-7-2.5Z"></path><path d="M5 10.5v3"></path><path d="M17 6a7 7 0 0 1 0 10M19.5 3.5a11 11 0 0 1 0 15"></path></svg>
+          </div>
+          <div>
+            <div class="section-tag">05 · Signal</div>
+            <h2 class="section-title">This Week in Graves' Disease</h2>
+          </div>
+        </div>
+      </div>
+      <div class="source-line">Attempts a live news query on load (Google News, via a read-only RSS-to-JSON relay) and automatically re-checks every 24h <span id="newsStatus"><span class="stale-badge">curated fallback</span></span></div>
+
+      <div class="timeline" id="newsTimeline"><div class="t-item approval"><div class="t-dot"></div><div class="t-date">26 Jun 2026</div>
+      <div class="t-body">
+        <span class="tag approval">approval</span>
+        <p class="t-headline">FDA approves Viridian's veligrotug as Lumvoa™ for active thyroid eye disease</p>
+        <p class="t-desc">The anti-IGF-1R antibody becomes a newly approved IV option for active TED, adding commercial competition to teprotumumab as Viridian moves toward launch.</p>
+        <p class="t-src">Source: GDATF / trade press</p>
+      </div>
+    </div><div class="t-item trial"><div class="t-dot"></div><div class="t-date">2026</div>
+      <div class="t-body">
+        <span class="tag trial">trial</span>
+        <p class="t-headline">argenx opens VitaliThy Phase 3 for efgartigimod PH20 SC in Graves' disease</p>
+        <p class="t-desc">The subcutaneous anti-FcRn program moves into a pivotal setting, testing whether patients can reach euthyroid status off antithyroid drugs — a label claim distinct from thyroid eye disease competitors.</p>
+        <p class="t-src">Source: ClinicalTrials.gov (NCT07596849)</p>
+      </div>
+    </div><div class="t-item trial"><div class="t-dot"></div><div class="t-date">Q1 2026</div>
+      <div class="t-body">
+        <span class="tag trial">trial</span>
+        <p class="t-headline">Immunovant advances IMVT-1402 pivotal work in hyperthyroid Graves' disease</p>
+        <p class="t-desc">Feeder studies and a long-term rollover/extension study are underway, part of a broader plan to bring IMVT-1402 across roughly ten autoimmune indications.</p>
+        <p class="t-src">Source: ClinicalTrials.gov; company disclosures</p>
+      </div>
+    </div><div class="t-item trial"><div class="t-dot"></div><div class="t-date">2025–26</div>
+      <div class="t-body">
+        <span class="tag trial">trial</span>
+        <p class="t-headline">Sanofi's oral BTK inhibitor rilzabrutinib enters Phase 2 in Graves' disease</p>
+        <p class="t-desc">An oral, non-antibody mechanism gives Sanofi a differentiated entry versus the injectable FcRn- and IGF-1R-targeted field.</p>
+        <p class="t-src">Source: ClinicalTrials.gov (NCT06984627)</p>
+      </div>
+    </div></div>
+      <p style="font-size:12px;color:var(--muted); margin-top:14px;" id="newsFootnote">If the live relay is unreachable from your network, the most recent curated brief is shown instead — still dated, still sourced.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer id="sources">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-mark" style="margin-bottom:10px;">
+          <svg viewBox="0 0 432 126" xmlns="http://www.w3.org/2000/svg" style="height:20px;width:auto;">
+            <text x="0" y="90" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="90">
+              <tspan fill="#58BD2B">bio</tspan><tspan fill="#FFFFFF">haven</tspan>
+            </text>
+          </svg>
+        </div>
+        <p style="max-width:320px;">Graves' Disease Regulatory &amp; Competitive Intelligence. For internal research and competitive-intelligence use only. Not medical advice, and not for promotional use.</p>
+      </div>
+      <div>
+        <h4>Data Sources</h4>
+        <ul>
+          <li><a href="https://clinicaltrials.gov/" target="_blank" rel="noopener">ClinicalTrials.gov</a></li>
+          <li><a href="https://open.fda.gov/" target="_blank" rel="noopener">openFDA</a></li>
+          <li><a href="https://europepmc.org/" target="_blank" rel="noopener">Europe PMC</a></li>
+          <li>Company &amp; trade press (curated)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="file:///Users/ryan/Downloads/graves-disease-intelligence_4.html#dashboard" class="nav-link">Dashboard</a></li>
+          <li><a href="file:///Users/ryan/Downloads/graves-disease-intelligence_4.html#brief" class="nav-link">Weekly Brief</a></li>
+          <li><a href="file:///Users/ryan/Downloads/graves-disease-intelligence_4.html#companies" class="nav-link">Company Tracker</a></li>
+          <li><a href="https://www.biohaven.com/" target="_blank" rel="noopener">Biohaven.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom" id="footerDate">© 2026 Biohaven Ltd. All rights reserved. Every record links to its original public source with an access date. Accessed Jul 13, 2026.</div>
+  </div>
+</footer>
+
+<script>
+/* ===== THEME (simple in-page toggle, single-page site) ===== */
+function applyTheme(t){
+  document.documentElement.setAttribute('data-theme', t);
+  const btn = document.getElementById('themeToggle');
+  if(btn) btn.textContent = t === 'dark' ? '☀ Light mode' : '● Dark mode';
+}
+let currentTheme = 'light';
+applyTheme(currentTheme);
+const themeBtn = document.getElementById('themeToggle');
+if(themeBtn){
+  themeBtn.addEventListener('click', ()=>{
+    currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
+    applyTheme(currentTheme);
+  });
+}
+
+const today = new Date();
+const fmt = d => d.toLocaleDateString('en-US', { day:'numeric', month:'short', year:'numeric' });
+document.querySelectorAll('.asOfInline').forEach(el => el.textContent = fmt(today));
+document.getElementById('footerDate').textContent = '© ' + today.getFullYear() + ' Biohaven Ltd. All rights reserved. Every record links to its original public source with an access date. Accessed ' + fmt(today) + '.';
+
+const io = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+}, {threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+function countUp(el, target, suffix){
+  const dur = 900; const start = performance.now();
+  function step(now){
+    const p = Math.min((now-start)/dur, 1);
+    const val = Math.floor(p * target);
+    el.textContent = val.toLocaleString() + (suffix||'');
+    if(p<1) requestAnimationFrame(step); else el.textContent = target.toLocaleString() + (suffix||'');
+  }
+  requestAnimationFrame(step);
+}
+
+function statusBadge(status){
+  const s = (status||'').toUpperCase();
+  if(s.includes('RECRUIT') && !s.includes('NOT') && !s.includes('INVITATION')) return ['badge recruiting','Recruiting'];
+  if(s.includes('ACTIVE')) return ['badge active','Active / enrolling'];
+  if(s.includes('COMPLETED')) return ['badge completed','Completed'];
+  if(s.includes('TERMINATED')||s.includes('WITHDRAWN')||s.includes('SUSPENDED')) return ['badge terminated','Terminated'];
+  if(s.includes('NOT_YET')) return ['badge notyet','Not yet recruiting'];
+  return ['badge other', (status||'—').replace(/_/g,' ')];
+}
+function phaseLabel(phases){
+  if(!phases || !phases.length) return 'N/A';
+  return phases.map(p=>p.replace('PHASE','P').replace('NA','N/A')).join('/');
+}
+function fmtDate(d){
+  if(!d) return '—';
+  const dt = new Date(d);
+  if(isNaN(dt)) return d;
+  return dt.toLocaleDateString('en-US', {day:'numeric', month:'short', year:'numeric'});
+}
+
+let allStudies = [];
+
+async function loadTrials(){
+  const body = document.getElementById('trialBody');
+  try{
+    const url = 'https://clinicaltrials.gov/api/v2/studies?query.cond=Graves%20Disease&pageSize=100&sort=LastUpdatePostDate:desc&fields=NCTId,BriefTitle,OverallStatus,Phase,LeadSponsorName,EnrollmentCount,LastUpdatePostDate';
+    const res = await fetch(url);
+    if(!res.ok) throw new Error('bad response');
+    const data = await res.json();
+    allStudies = (data.studies||[]).map(s=>{
+      const p = s.protocolSection||{};
+      return {
+        nct: p.identificationModule?.nctId,
+        title: p.identificationModule?.briefTitle,
+        status: p.statusModule?.overallStatus,
+        phases: p.designModule?.phases,
+        sponsor: p.sponsorCollaboratorsModule?.leadSponsor?.name,
+        enroll: p.designModule?.enrollmentInfo?.count,
+        updated: p.statusModule?.lastUpdatePostDateStruct?.date
+      };
+    });
+    const total = data.totalCount ?? allStudies.length;
+    countUp(document.getElementById('statTrials'), total);
+    document.getElementById('statTrialsSub').textContent = allStudies.filter(s=>(s.status||'').includes('RECRUITING')).length + ' recruiting in latest pull';
+    renderTrials();
+  }catch(e){
+    document.getElementById('statTrials').textContent = '—';
+    document.getElementById('statTrialsSub').textContent = 'Live query unavailable in this view';
+    body.innerHTML = '<tr class="loading-row"><td colspan="6">Could not reach ClinicalTrials.gov from this browser session — open <a href="https://clinicaltrials.gov/search?cond=Graves%20Disease" target="_blank" rel="noopener">clinicaltrials.gov</a> directly.</td></tr>';
+  }
+}
+
+function renderTrials(){
+  const body = document.getElementById('trialBody');
+  const phaseF = document.getElementById('phaseFilter').value;
+  const statusF = document.getElementById('statusFilter').value;
+  let rows = allStudies;
+  if(phaseF) rows = rows.filter(s => (s.phases||[]).includes(phaseF));
+  if(statusF) rows = rows.filter(s => statusF.split(',').some(st => (s.status||'').toUpperCase()===st));
+  document.getElementById('trialCount').textContent = rows.length + ' shown';
+  if(!rows.length){
+    body.innerHTML = '<tr class="loading-row"><td colspan="6">No trials match this filter.</td></tr>';
+    return;
+  }
+  body.innerHTML = rows.slice(0,60).map(s=>{
+    const [cls,label] = statusBadge(s.status);
+    return `<tr>
+      <td><a href="https://clinicaltrials.gov/study/${s.nct}" target="_blank" rel="noopener">${s.title||s.nct}</a><span class="nct">${s.nct||''}</span></td>
+      <td>${phaseLabel(s.phases)}</td>
+      <td><span class="${cls}">${label}</span></td>
+      <td>${s.sponsor||'—'}</td>
+      <td>${s.enroll ?? '—'}</td>
+      <td>${fmtDate(s.updated)}</td>
+    </tr>`;
+  }).join('');
+}
+if(document.getElementById('phaseFilter')){
+  document.getElementById('phaseFilter').addEventListener('change', renderTrials);
+  document.getElementById('statusFilter').addEventListener('change', renderTrials);
+}
+
+async function loadFDA(){
+  const body = document.getElementById('fdaBody');
+  try{
+    const url = 'https://api.fda.gov/drug/label.json?search=indications_and_usage:"Graves"&limit=15';
+    const res = await fetch(url);
+    if(!res.ok) throw new Error('bad response');
+    const data = await res.json();
+    const results = data.results||[];
+    countUp(document.getElementById('statApproved'), results.length);
+    document.getElementById('statApprovedSub').textContent = "with Graves' disease in the FDA label";
+    if(!results.length){
+      body.innerHTML = '<tr class="loading-row"><td colspan="4">No labeled products returned for this indication in the latest pull.</td></tr>';
+      return;
+    }
+    body.innerHTML = results.map(r=>{
+      const ob = r.openfda||{};
+      return `<tr>
+        <td>${(ob.brand_name||ob.generic_name||['—'])[0]}</td>
+        <td>${(ob.manufacturer_name||['—'])[0]}</td>
+        <td>${(ob.route||['—'])[0]}</td>
+        <td>${(ob.product_type||['—'])[0]}</td>
+      </tr>`;
+    }).join('');
+  }catch(e){
+    document.getElementById('statApproved').textContent = '—';
+    document.getElementById('statApprovedSub').textContent = 'Live query unavailable in this view';
+    body.innerHTML = '<tr class="loading-row"><td colspan="4">Could not reach openFDA from this browser session — open <a href="https://open.fda.gov" target="_blank" rel="noopener">open.fda.gov</a> directly.</td></tr>';
+  }
+}
+
+async function loadPubs(){
+  const grid = document.getElementById('pubGrid');
+  try{
+    const url = 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Graves%27%20disease%22%20AND%20treatment&format=json&sort=P_PDATE_D%20desc&pageSize=12';
+    const res = await fetch(url);
+    if(!res.ok) throw new Error('bad response');
+    const data = await res.json();
+    const results = data.resultList?.result||[];
+    countUp(document.getElementById('statPubs'), data.hitCount ?? results.length);
+    document.getElementById('statPubsSub').textContent = 'indexed in Europe PMC';
+    if(!results.length){
+      grid.innerHTML = '<div class="doc-card"><div class="title">No recent publications returned.</div></div>';
+      return;
+    }
+    grid.innerHTML = results.slice(0,10).map(r=>{
+      const link = r.doi ? `https://doi.org/${r.doi}` : (r.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/` : '#');
+      return `<div class="doc-card">
+        <span class="date">${r.firstPublicationDate||''}</span>
+        <p class="title"><a href="${link}" target="_blank" rel="noopener">${r.title||'Untitled'}</a></p>
+        <div class="meta">${(r.authorString||'').split(',').slice(0,4).join(', ')}${(r.authorString||'').split(',').length>4?', et al.':''} — ${r.journalTitle||r.source||''}</div>
+      </div>`;
+    }).join('');
+  }catch(e){
+    document.getElementById('statPubs').textContent = '—';
+    document.getElementById('statPubsSub').textContent = 'Live query unavailable in this view';
+    grid.innerHTML = '<div class="doc-card"><div class="title">Could not reach Europe PMC from this browser session — open <a href="https://europepmc.org/search?query=Graves%27%20disease" target="_blank" rel="noopener">europepmc.org</a> directly.</div></div>';
+  }
+}
+
+/* Company stage tracker */
+const STAGES = ['Discovery','Preclinical','Phase 1','Phase 2','Phase 3','Filed','Approved'];
+const companies = [
+  {name:"Viridian Therapeutics", drug:"Veligrotug (Lumvoa™)", moa:"IGF-1R", mech:"Anti-IGF-1R monoclonal antibody, IV", stage:6, color:"#E5573B",
+   note:"FDA approved 26 Jun 2026 as Lumvoa™; commercial launch underway. Subcutaneous follow-on VRDN-003 in REVEAL trials for active & chronic TED.",
+   src:"https://gdatf.org/", srcLabel:"GDATF news; company disclosures"},
+  {name:"Immunovant", drug:"IMVT-1402", moa:"FcRn", mech:"Anti-FcRn monoclonal antibody — lowers pathogenic IgG (incl. TRAb)", stage:4, color:"#0047BB",
+   note:"Pivotal program ongoing (feeder studies + rollover extension); batoclimab (IMVT-1401) also in-house as a backup FcRn asset.",
+   src:"https://clinicaltrials.gov/study/NCT06727604", srcLabel:"ClinicalTrials.gov"},
+  {name:"argenx", drug:"Efgartigimod PH20 SC", moa:"FcRn", mech:"Anti-FcRn antibody fragment, subcutaneous", stage:4, color:"#0047BB",
+   note:"VitaliThy Phase 3 (NCT07596849) tests proportion euthyroid off antithyroid drugs at week 24; already marketed as VYVGART in other indications.",
+   src:"https://clinicaltrials.gov/study/NCT07596849", srcLabel:"ClinicalTrials.gov"},
+  {name:"Alumis", drug:"Lonigutamab", moa:"IGF-1R", mech:"Next-gen anti-IGF-1R antibody, subcutaneous", stage:3, color:"#E5573B",
+   note:"Positioned as a subcutaneous, more convenient challenger to IV IGF-1R therapies, aiming to retain teprotumumab-class efficacy with improved dosing.",
+   src:"https://www.alumis.com/pipeline/lonigutamab/", srcLabel:"Alumis pipeline page"},
+  {name:"Sanofi", drug:"Rilzabrutinib", moa:"BTK", mech:"Oral BTK inhibitor", stage:2, color:"#9A6300",
+   note:"Trial (NCT06984627) testing an oral, non-antibody mechanism — a differentiated route vs. the injectable FcRn/IGF-1R field.",
+   src:"https://clinicaltrials.gov/study/NCT06984627", srcLabel:"ClinicalTrials.gov"},
+];
+
+function renderTracker(){
+  const el = document.getElementById('trackerList');
+  if(!el) return;
+  el.innerHTML = companies.map(c=>{
+    const pct = (c.stage/(STAGES.length-1))*100;
+    const labels = STAGES.map((s,i)=>`<span class="${i<=c.stage?'reached':''}">${s}</span>`).join('');
+    return `<div class="track-row reveal">
+      <div class="track-id">
+        <span class="moa-pill" style="background:${c.color}1A; color:${c.color};">${c.moa}</span>
+        <p class="company">${c.name}</p>
+        <p class="drug">${c.drug}</p>
+        <div class="mech">${c.mech}</div>
+      </div>
+      <div>
+        <div class="stage-track">
+          <div class="stage-bar">
+            <div class="stage-fill" style="width:${pct}%; background:${c.color};"></div>
+          </div>
+          <div class="stage-marker" style="left:${pct}%; background:${c.color}; color:${c.color};"></div>
+        </div>
+        <div class="stage-labels">${labels}</div>
+        <div class="catalyst-note"><b>Next catalyst</b>${c.note}</div>
+        <div class="track-src"><a href="${c.src}" target="_blank" rel="noopener">Source: ${c.srcLabel}</a></div>
+      </div>
+    </div>`;
+  }).join('');
+  document.querySelectorAll('#trackerList .reveal').forEach(r=>io.observe(r));
+}
+
+const FALLBACK_NEWS = [
+  {date:"26 Jun 2026", tag:"approval", headline:"FDA approves Viridian's veligrotug as Lumvoa\u2122 for active thyroid eye disease",
+   desc:"The anti-IGF-1R antibody becomes a newly approved IV option for active TED, adding commercial competition to teprotumumab as Viridian moves toward launch.",
+   src:"GDATF / trade press"},
+  {date:"2026", tag:"trial", headline:"argenx opens VitaliThy Phase 3 for efgartigimod PH20 SC in Graves' disease",
+   desc:"The subcutaneous anti-FcRn program moves into a pivotal setting, testing whether patients can reach euthyroid status off antithyroid drugs \u2014 a label claim distinct from thyroid eye disease competitors.",
+   src:"ClinicalTrials.gov (NCT07596849)"},
+  {date:"Q1 2026", tag:"trial", headline:"Immunovant advances IMVT-1402 pivotal work in hyperthyroid Graves' disease",
+   desc:"Feeder studies and a long-term rollover/extension study are underway, part of a broader plan to bring IMVT-1402 across roughly ten autoimmune indications.",
+   src:"ClinicalTrials.gov; company disclosures"},
+  {date:"2025\u201326", tag:"trial", headline:"Sanofi's oral BTK inhibitor rilzabrutinib enters Phase 2 in Graves' disease",
+   desc:"An oral, non-antibody mechanism gives Sanofi a differentiated entry versus the injectable FcRn- and IGF-1R-targeted field.",
+   src:"ClinicalTrials.gov (NCT06984627)"}
+];
+
+function renderNewsItems(items, isLive){
+  const el = document.getElementById('newsTimeline');
+  el.innerHTML = items.map(n=>{
+    return `<div class="t-item ${n.tag}"><div class="t-dot"></div><div class="t-date">${n.date}</div>
+      <div class="t-body">
+        <span class="tag ${n.tag}">${n.tag}</span>
+        <p class="t-headline">${n.link ? `<a href="${n.link}" target="_blank" rel="noopener" style="color:inherit;">${n.headline}</a>` : n.headline}</p>
+        ${n.desc ? `<p class="t-desc">${n.desc}</p>` : ''}
+        <p class="t-src">Source: ${n.src}</p>
+      </div>
+    </div>`;
+  }).join('');
+  const status = document.getElementById('newsStatus');
+  if(isLive){
+    status.innerHTML = '<span class="live-badge"><span class="dot2"></span>live</span>';
+  }else{
+    status.innerHTML = '<span class="stale-badge">curated fallback</span>';
+  }
+}
+
+async function loadNews(){
+  try{
+    const gnews = 'https://news.google.com/rss/search?q=%22Graves%27%20disease%22%20drug%20OR%20trial%20OR%20FDA&hl=en-US&gl=US&ceid=US:en';
+    const relay = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(gnews) + '&count=12';
+    const res = await fetch(relay);
+    if(!res.ok) throw new Error('relay unavailable');
+    const data = await res.json();
+    const items = (data.items||[]).slice(0,10).map(it=>{
+      const d = it.pubDate ? new Date(it.pubDate) : null;
+      return {
+        date: d ? fmtDate(d) : '',
+        tag: 'trial',
+        headline: (it.title||'').replace(/\s*-\s*[^-]+$/, ''),
+        desc: '',
+        src: (it.title||'').split(' - ').pop() || 'Google News',
+        link: it.link
+      };
+    });
+    if(!items.length) throw new Error('empty feed');
+    renderNewsItems(items, true);
+  }catch(e){
+    renderNewsItems(FALLBACK_NEWS, false);
+  }
+}
+
+async function loadAll(){
+  const btn = document.getElementById('refreshBtn');
+  const status = document.getElementById('lastRefreshed');
+  if(btn) btn.disabled = true;
+  if(status) status.textContent = 'refreshing…';
+  const tasks = [];
+  if(document.getElementById('trialBody')) tasks.push(loadTrials());
+  if(document.getElementById('fdaBody')) tasks.push(loadFDA());
+  if(document.getElementById('pubGrid')) tasks.push(loadPubs());
+  if(document.getElementById('newsTimeline')) tasks.push(loadNews());
+  await Promise.allSettled(tasks);
+  const now = new Date();
+  const stamp = 'last refreshed ' + now.toLocaleDateString('en-US',{day:'numeric',month:'short',year:'numeric'}) + ' \u00b7 ' + now.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
+  if(status) status.textContent = stamp;
+  if(btn) btn.disabled = false;
+}
+
+document.getElementById('refreshBtn').addEventListener('click', loadAll);
+renderTracker();
+loadAll();
+setInterval(loadAll, 24*60*60*1000);
+
+</script>
+
+
+</body></html>
